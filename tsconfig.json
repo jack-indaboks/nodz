@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                // Modern JS output
+    "module": "ESNext",                // Keep native ESM
+    "moduleResolution": "NodeNext",    // Proper ESM+TS resolution
+    "outDir": "dist",                   // Compile output directory
+    "rootDir": "src",                   // Where your TS lives
+    "declaration": true,                // Generate .d.ts files for consumers
+    "declarationMap": true,             // Let editors jump from .d.ts to TS source
+    "sourceMap": true,                  // Map JS back to TS for debugging
+    "strict": true,                     // Enable all strict type checks
+    "esModuleInterop": true,            // Allow default import of CJS modules
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+}

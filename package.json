@@ -1,0 +1,27 @@
+{
+  "name": "nodz",
+  "version": "0.1.0",
+  "description": "nōdz kernel — minimalist knowledge system core",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "knowledge",
+    "graph",
+    "kernel",
+    "nōdz"
+  ],
+  "author": "jack_indaboks",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
